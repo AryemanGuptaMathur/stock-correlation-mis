@@ -4,6 +4,26 @@ Code and results for the note *Maximum independent sets in stock correlation gra
 
 For each 60-trading-day window of S&P 500 daily returns from 1985 to 2025 (2,054 windows, stepped five days), two stocks are joined when their sample correlation is at least 0.5. The note computes the independence number of every one of these graphs exactly, verifies it several ways, compares five exact solvers, and studies how factor structure affects the problem.
 
+## Paper
+
+**Maximum independent sets in stock correlation graphs: NP-hard for factor models, exact on 41 years of data**\
+Aryeman Gupta Mathur, University of Wisconsin–Madison\
+Under review at *Operations Research Letters* (2026).
+
+- **Preprint:** arXiv link coming soon (December 2026).
+- **Source:** LaTeX source of the note and its online appendix in [`paper/`](paper/).
+
+### Citation
+
+```bibtex
+@misc{guptamathur2026mis,
+  author = {Gupta Mathur, Aryeman},
+  title  = {Maximum independent sets in stock correlation graphs: {NP}-hard for factor models, exact on 41 years of data},
+  year   = {2026},
+  note   = {Under review at Operations Research Letters}
+}
+```
+
 ## What is here
 
 | Folder | Contents |
