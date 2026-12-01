@@ -1,0 +1,12 @@
+{
+  "drawings": 300,
+  "grid_graph_identical": 300,
+  "alpha_checked": 99,
+  "alpha_formula_holds": 99,
+  "cap_checked": 100,
+  "cap_graph_identical": 100,
+  "max_points": 349,
+  "max_bits_per_coordinate": 28,
+  "fixed_cutoff_half_checked": 80,
+  "fixed_cutoff_half_identical": 80
+}

@@ -1,0 +1,56 @@
+{
+  "n_windows": 2054,
+  "n_below_30": 53,
+  "n_at_least_30": 2001,
+  "undetermined_remaining": 0,
+  "by_basis": {
+    "certificate_lower_atleast": 1999,
+    "certificate_upper_below": 41,
+    "exact_atleast": 2,
+    "exact_below": 12
+  },
+  "runs": [
+    {
+      "start": "1987-10-22",
+      "end": "1987-11-27",
+      "windows": 6,
+      "n_exact_basis": 1
+    },
+    {
+      "start": "1987-12-11",
+      "end": "1987-12-18",
+      "windows": 2,
+      "n_exact_basis": 2
+    },
+    {
+      "start": "1988-01-05",
+      "end": "1988-01-12",
+      "windows": 2,
+      "n_exact_basis": 2
+    },
+    {
+      "start": "2008-10-14",
+      "end": "2009-01-16",
+      "windows": 14,
+      "n_exact_basis": 4
+    },
+    {
+      "start": "2010-07-22",
+      "end": "2010-07-22",
+      "windows": 1,
+      "n_exact_basis": 1
+    },
+    {
+      "start": "2011-08-09",
+      "end": "2011-11-09",
+      "windows": 14,
+      "n_exact_basis": 0
+    },
+    {
+      "start": "2020-03-11",
+      "end": "2020-06-12",
+      "windows": 14,
+      "n_exact_basis": 2
+    }
+  ]
+}

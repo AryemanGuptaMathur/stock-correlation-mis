@@ -1,0 +1,51 @@
+{
+  "gnp": {
+    "windows": 30,
+    "runs_per_solver": {
+      "cpsat": 30,
+      "kamis": 30,
+      "pmc": 30,
+      "vcs": 30
+    },
+    "solved_by": {
+      "cpsat": 4,
+      "kamis": 4,
+      "pmc": 6,
+      "vcs": 6
+    },
+    "solved_by_any": 8,
+    "solved_by_none_deciles": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "solved_by_none": 22,
+    "values_disagree": 0,
+    "invalid_sets": 0
+  },
+  "rewire": {
+    "windows": 30,
+    "runs_per_solver": {
+      "cpsat": 30,
+      "kamis": 30,
+      "pmc": 30,
+      "vcs": 30
+    },
+    "solved_by": {
+      "cpsat": 30,
+      "kamis": 30,
+      "pmc": 30,
+      "vcs": 30
+    },
+    "solved_by_any": 30,
+    "solved_by_none_deciles": [],
+    "solved_by_none": 0,
+    "values_disagree": 0,
+    "invalid_sets": 0
+  }
+}

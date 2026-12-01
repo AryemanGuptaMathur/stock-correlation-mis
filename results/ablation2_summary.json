@@ -1,0 +1,33 @@
+{
+  "windows": 206,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "limit_s": 120.0,
+  "levels": {
+    "1": {
+      "runs": 618,
+      "optimal_runs": 510,
+      "windows_optimal_all_seeds": 167,
+      "median_s": 4.4535,
+      "sgm_s": 7.1496664942279065,
+      "median_branches": 129517.5,
+      "root_closed": 25,
+      "root_gap_median": 18.0,
+      "root_gap_max": 121
+    },
+    "2": {
+      "runs": 618,
+      "optimal_runs": 618,
+      "windows_optimal_all_seeds": 206,
+      "median_s": 0.1195,
+      "sgm_s": 0.5467260921068466,
+      "median_branches": 2014.0,
+      "root_closed": 84,
+      "root_gap_median": 1.5,
+      "root_gap_max": 122
+    }
+  }
+}

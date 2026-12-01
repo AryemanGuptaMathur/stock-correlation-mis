@@ -1,0 +1,16 @@
+{
+  "selftest_graphs": 60,
+  "selftest_failures": 0,
+  "windows": 2054,
+  "splittance": {
+    "min": 154,
+    "median": 3171.5,
+    "max": 9680
+  },
+  "splittance_over_edges_median": 0.381,
+  "min_splittance_vs_max_cover_gap": [
+    154,
+    19
+  ],
+  "spearman_splittance_cover_gap": 0.667
+}

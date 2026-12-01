@@ -1,0 +1,15 @@
+date,n,edges,complement_edges,density,rebuild_matches,alpha_low,alpha_up,status,alpha_exact,seconds,set_independent,in_bracket,feasible_30,witness_certified
+1987-11-27,497,94831,28425,0.769382,True,27,33,exact,29,0.12,True,True,no,False
+1987-12-11,496,94723,28037,0.771611,True,26,31,exact,28,0.12,True,True,no,False
+1987-12-18,496,94950,27810,0.77346,True,28,31,exact,28,0.12,True,True,no,False
+1988-01-05,495,94538,27727,0.773222,True,29,32,exact,29,0.12,True,True,no,False
+1988-01-12,495,95502,26763,0.781107,True,24,31,exact,27,0.11,True,True,no,False
+2008-10-14,490,76931,42874,0.642135,True,29,36,exact,29,0.31,True,True,no,False
+2008-10-21,490,88163,31642,0.735887,True,23,30,exact,23,0.16,True,True,no,False
+2008-11-11,487,87876,30465,0.742566,True,24,32,exact,25,0.13,True,True,no,False
+2009-01-16,484,91130,25756,0.779649,True,26,32,exact,27,0.12,True,True,no,False
+2009-01-26,484,85945,30941,0.735289,True,29,38,exact,31,0.25,True,True,yes,False
+2010-07-22,496,103444,19316,0.842652,True,27,32,exact,29,0.09,True,True,no,False
+2010-07-29,497,102166,21090,0.828893,True,26,35,exact,32,0.1,True,True,yes,False
+2020-03-11,500,99840,24910,0.800321,True,25,30,exact,28,0.1,True,True,no,False
+2020-06-12,500,80105,44645,0.642124,True,28,34,exact,29,0.28,True,True,no,False

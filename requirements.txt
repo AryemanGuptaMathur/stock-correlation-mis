@@ -1,0 +1,10 @@
+# Versions used for every result (results/software_versions.json). Python 3.14.4.
+numpy==2.5.1
+pandas==3.0.3
+scipy==1.18.0
+networkx==3.6.1
+ortools==9.15.6755
+pyarrow==24.0.0
+# Lovász theta only (src/theta.py, theta_rerun.py), in a separate environment,
+# because cvxpy's highspy conflicts with ortools:
+#   cvxpy==1.9.3 (with SCS)

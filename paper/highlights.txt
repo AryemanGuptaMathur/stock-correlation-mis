@@ -1,0 +1,5 @@
+Under one positive factor, a correlation graph is a threshold graph.
+With three positive factors the problem is NP-hard, even with valid loadings given.
+Exact independence numbers for all 2,054 S&P 500 graphs at cutoff 0.5.
+A branch-and-reduce code solves every window in under three seconds.
+Degree-preserving rewirings stay easy; random graphs of equal density are hard.

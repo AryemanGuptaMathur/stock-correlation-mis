@@ -1,0 +1,9 @@
+{
+  "windows": 30,
+  "c5_found": 30,
+  "all_verified": true,
+  "theta_excess_gt_half": 12,
+  "theta_excess_gt_half_with_c5": 12,
+  "no_c5_dates": [],
+  "no_c5_theta_excess": []
+}

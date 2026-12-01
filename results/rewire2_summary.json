@@ -1,0 +1,35 @@
+{
+  "graphs": 90,
+  "windows": 30,
+  "moved_share": {
+    "min": 0.0604,
+    "median": 0.6493
+  },
+  "low_move_graphs": 24,
+  "solved": {
+    "cpsat": 90,
+    "vcs": 90
+  },
+  "runs": {
+    "cpsat": 90,
+    "vcs": 90
+  },
+  "solved_by_any": 90,
+  "invalid": 0,
+  "values_disagree": 0,
+  "kernel_empty": 48,
+  "kernel_n_median": 0.0,
+  "vcs_max_s": 2.22,
+  "cpsat_max_s": 149.78,
+  "alpha_minus_real": {
+    "min": 18,
+    "max": 100
+  },
+  "moved_at_least_half": {
+    "graphs": 66,
+    "windows": 22,
+    "max_density": 0.216626,
+    "solved_by_both": 66,
+    "vcs_max_s": 2.22
+  }
+}

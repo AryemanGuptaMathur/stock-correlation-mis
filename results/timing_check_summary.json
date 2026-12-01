@@ -1,0 +1,12 @@
+{
+  "windows": 20,
+  "decile": 9,
+  "limit_s": 600.0,
+  "agree": 20,
+  "cpsat_median": 3.86,
+  "cpsat_max": 19.51,
+  "kamis_median": 62.284499999999994,
+  "kamis_max": 189.699,
+  "cpsat_faster": 20,
+  "ratio_of_medians": 16.1
+}

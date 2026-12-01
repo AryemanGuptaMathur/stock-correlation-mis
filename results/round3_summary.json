@@ -1,0 +1,100 @@
+{
+  "vcs_all": {
+    "windows": 2054,
+    "solved": 2054,
+    "value_equals_exact": 2054,
+    "valid": 2054,
+    "median_s": 0.11,
+    "max_s": 2.7,
+    "max_s_exact": 2.715,
+    "max_s_under": 3,
+    "total_min": 5.5
+  },
+  "vcs_grid": {
+    "graphs": 3594,
+    "solved": 3594,
+    "invalid": 0,
+    "cpsat_30s_optimal": 3371,
+    "agree_with_cpsat": 3371,
+    "cpsat_30s_not_optimal": 223,
+    "vcs_inside_cpsat_bracket": 223,
+    "by_setting": {
+      "tau=0.4": {
+        "windows": 514,
+        "below_30": 35,
+        "median_s": 0.94,
+        "max_s": 79.8
+      },
+      "tau=0.45": {
+        "windows": 514,
+        "below_30": 21,
+        "median_s": 0.23,
+        "max_s": 2.8
+      },
+      "tau=0.55": {
+        "windows": 514,
+        "below_30": 7,
+        "median_s": 0.09,
+        "max_s": 0.9
+      },
+      "tau=0.6": {
+        "windows": 514,
+        "below_30": 3,
+        "median_s": 0.09,
+        "max_s": 0.6
+      },
+      "window=40": {
+        "windows": 515,
+        "below_30": 16,
+        "median_s": 0.32,
+        "max_s": 4.8
+      },
+      "window=90": {
+        "windows": 512,
+        "below_30": 11,
+        "median_s": 0.09,
+        "max_s": 0.5
+      },
+      "window=120": {
+        "windows": 511,
+        "below_30": 11,
+        "median_s": 0.09,
+        "max_s": 0.3
+      }
+    },
+    "cpsat_30s_not_optimal_by_setting": {
+      "tau=0.4": 144,
+      "tau=0.45": 34,
+      "tau=0.55": 1,
+      "tau=0.6": 0,
+      "window=40": 44,
+      "window=90": 0,
+      "window=120": 0
+    },
+    "max_s_exact": 79.811,
+    "max_s_under": 80,
+    "max_s_excluding_tau040": 4.8
+  },
+  "rewire_timing": {
+    "windows": 30,
+    "rewired_graphs": 90,
+    "all_solved": true,
+    "invalid": 0,
+    "values_disagree": 0,
+    "vcs_rewired_max_s": 0.96,
+    "vcs_real_max_s": 1.14,
+    "cpsat_rewired_median_s": 0.25,
+    "cpsat_rewired_max_s": 104.5,
+    "cpsat_real_max_s": 11.5,
+    "cpsat_real_max_s_under": 12,
+    "cpsat_rewired_over_10x_real": 7,
+    "cpsat_rewired_over_10x_real_windows": 3,
+    "rewired_kernel_empty": 48,
+    "rewired_kernel_larger_than_real": 26,
+    "rewired_kernel_larger_vcs_max_s": 0.96
+  },
+  "pmc_unsolved_densities": [
+    0.034,
+    0.084
+  ]
+}

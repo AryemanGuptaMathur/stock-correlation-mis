@@ -1,0 +1,14 @@
+{
+  "n_windows": 2054,
+  "n_run": 2054,
+  "n_failures": 0,
+  "failure_types": {},
+  "n_exact": 2054,
+  "n_exact_two_methods": 57,
+  "n_open": 0,
+  "feasible_30": {
+    "yes": 2001,
+    "no": 53
+  },
+  "witness_certified": 90
+}

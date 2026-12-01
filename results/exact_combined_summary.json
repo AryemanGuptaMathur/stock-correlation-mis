@@ -1,0 +1,39 @@
+{
+  "n_exact": 57,
+  "n_below_30": 53,
+  "alpha_range_below_30": [
+    12,
+    29
+  ],
+  "greedy_gap": {
+    "counts": {
+      "0": 21,
+      "1": 18,
+      "2": 14,
+      "3": 3,
+      "6": 1
+    },
+    "max": 6
+  },
+  "cover_gap": {
+    "counts": {
+      "0": 1,
+      "1": 15,
+      "2": 14,
+      "3": 8,
+      "4": 8,
+      "5": 7,
+      "7": 4
+    },
+    "max": 7
+  },
+  "max_seconds": 6.65,
+  "complement_edges_range": [
+    5719,
+    57709
+  ],
+  "density_range": [
+    0.534,
+    0.954
+  ]
+}

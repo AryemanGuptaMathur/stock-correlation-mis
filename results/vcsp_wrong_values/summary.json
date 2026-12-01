@@ -1,0 +1,33 @@
+{
+  "search": "400 random graphs, 8-39 vertices, edge probability U(0.05,0.5), seed 1; exact alpha by networkx",
+  "examples": {
+    "none": {
+      "n": 23,
+      "edges": 131,
+      "alpha": 5,
+      "vcsp_alpha": 3,
+      "file": "repro_none.txt"
+    },
+    "only_deg1": {
+      "n": 16,
+      "edges": 37,
+      "alpha": 7,
+      "vcsp_alpha": 6,
+      "file": "repro_only_deg1.txt"
+    },
+    "only_dom": {
+      "n": 23,
+      "edges": 131,
+      "alpha": 5,
+      "vcsp_alpha": 2,
+      "file": "repro_only_dom.txt"
+    },
+    "only_fold2": {
+      "n": 23,
+      "edges": 131,
+      "alpha": 5,
+      "vcsp_alpha": 4,
+      "file": "repro_only_fold2.txt"
+    }
+  }
+}

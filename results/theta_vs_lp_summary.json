@@ -1,0 +1,10 @@
+{
+  "windows": 30,
+  "share_closed_by_lp": 0.513,
+  "share_closed_by_theta": 0.947,
+  "lp_floor_equals_alpha": 8,
+  "theta_floor_equals_alpha": 28,
+  "theta_minus_lp_max": 0.0009,
+  "theta_exceeds_alpha_by_more_than_0_5": 12,
+  "partition_matches_theta_csv": 27
+}

@@ -1,0 +1,23 @@
+{
+  "window_days": 60,
+  "step_days": 5,
+  "tau": 0.5,
+  "reference_k": 30,
+  "min_members": 300,
+  "greedy_restarts_paper": 3,
+  "cpsat_limit_s": 600,
+  "cpsat_v1_limit_s": 120,
+  "cpsat_workers": 1,
+  "linearization_level": 2,
+  "highs_limit_s": 600,
+  "sweep_grid_step_days": 20,
+  "bootstrap_draws": 100,
+  "bootstrap_mean_block": 7,
+  "sensitivity_sweep_limit_s": 30,
+  "bruteforce_max_n": 14,
+  "tiebreak_seeds": 20,
+  "hardware_cores": 12,
+  "hardware_ram_gb": 18,
+  "seed": 20260706,
+  "note": "Design constants of the note, written by hand from the scripts named in each section; cited by check_numbers.py."
+}

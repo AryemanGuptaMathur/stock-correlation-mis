@@ -1,0 +1,9 @@
+{
+  "windows": 206,
+  "lp_floor_equals_alpha": 52,
+  "gap_median": 3.0,
+  "gap_max": 10,
+  "gap_le_2": 95,
+  "partition_gap_median": 8.0,
+  "share_of_partition_gap_closed_by_lp": 0.526
+}

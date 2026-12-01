@@ -1,0 +1,234 @@
+{
+  "by_kind_config": {
+    "gnp": {
+      "full": {
+        "attempted": 30,
+        "finished": 5,
+        "checked": 5,
+        "wrong": 0
+      },
+      "noLB": {
+        "attempted": 30,
+        "finished": 5,
+        "checked": 5,
+        "wrong": 0
+      },
+      "only_deg1": {
+        "attempted": 30,
+        "finished": 6,
+        "checked": 6,
+        "wrong": 0
+      }
+    },
+    "real": {
+      "full": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_LP": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_deg1": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_desk": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_dom": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_fold2": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_funnel": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_twin": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_unconfined": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "noLB": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "none": {
+        "attempted": 33,
+        "finished": 4,
+        "checked": 4,
+        "wrong": 4
+      },
+      "only_deg1": {
+        "attempted": 206,
+        "finished": 205,
+        "checked": 205,
+        "wrong": 11
+      }
+    },
+    "rewire": {
+      "full": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_LP": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_deg1": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_desk": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_dom": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_fold2": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_funnel": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_twin": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "minus_unconfined": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "noLB": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 0
+      },
+      "only_deg1": {
+        "attempted": 143,
+        "finished": 143,
+        "checked": 143,
+        "wrong": 12
+      }
+    },
+    "rw10": {
+      "full": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_LP": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_deg1": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_desk": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_dom": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_fold2": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_funnel": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_twin": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "minus_unconfined": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      },
+      "noLB": {
+        "attempted": 206,
+        "finished": 206,
+        "checked": 206,
+        "wrong": 0
+      }
+    }
+  },
+  "real_rw10_full_and_leave_one_out": {
+    "runs": 3708,
+    "finished": 3708,
+    "correct": 3708,
+    "wrong": 0
+  }
+}

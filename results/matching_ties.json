@@ -1,0 +1,35 @@
+{
+  "windows": [
+    {
+      "date": "1991-05-08",
+      "n_minus_nu": 334,
+      "partition": 334,
+      "tie": true
+    },
+    {
+      "date": "1991-09-30",
+      "n_minus_nu": 324,
+      "partition": 324,
+      "tie": true
+    },
+    {
+      "date": "1991-11-18",
+      "n_minus_nu": 335,
+      "partition": 335,
+      "tie": true
+    },
+    {
+      "date": "1992-05-04",
+      "n_minus_nu": 340,
+      "partition": 340,
+      "tie": true
+    },
+    {
+      "date": "1992-05-11",
+      "n_minus_nu": 342,
+      "partition": 342,
+      "tie": true
+    }
+  ],
+  "all_ties": true
+}

@@ -1,0 +1,254 @@
+{
+  "all_optimal": false,
+  "statuses": {
+    "OPTIMAL": 5192,
+    "FEASIBLE": 230
+  },
+  "all_sets_independent": true,
+  "tau": {
+    "0.4": {
+      "windows": 514,
+      "exact": 370,
+      "below_30": 35,
+      "at_least_30": 479,
+      "undecided": 0,
+      "min_upper": 8,
+      "min_date": "2020-04-23",
+      "years_below_30": [
+        "1987",
+        "1988",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2015",
+        "2020",
+        "2022",
+        "2025"
+      ]
+    },
+    "0.45": {
+      "windows": 514,
+      "exact": 480,
+      "below_30": 21,
+      "at_least_30": 493,
+      "undecided": 0,
+      "min_upper": 10,
+      "min_date": "2020-04-23",
+      "years_below_30": [
+        "1987",
+        "1988",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2020",
+        "2022",
+        "2025"
+      ]
+    },
+    "0.5": {
+      "windows": 514,
+      "exact": 511,
+      "below_30": 12,
+      "at_least_30": 502,
+      "undecided": 0,
+      "min_upper": 15,
+      "min_date": "2020-04-23",
+      "years_below_30": [
+        "1987",
+        "1988",
+        "2008",
+        "2009",
+        "2011",
+        "2020"
+      ]
+    },
+    "0.55": {
+      "windows": 514,
+      "exact": 513,
+      "below_30": 7,
+      "at_least_30": 507,
+      "undecided": 0,
+      "min_upper": 18,
+      "min_date": "2020-03-25",
+      "years_below_30": [
+        "2008",
+        "2011",
+        "2020"
+      ]
+    },
+    "0.6": {
+      "windows": 514,
+      "exact": 514,
+      "below_30": 3,
+      "at_least_30": 511,
+      "undecided": 0,
+      "min_upper": 26,
+      "min_date": "2020-04-23",
+      "years_below_30": [
+        "2020"
+      ]
+    }
+  },
+  "window": {
+    "40.0": {
+      "windows": 515,
+      "exact": 471,
+      "below_30": 16,
+      "at_least_30": 499,
+      "undecided": 0,
+      "min_upper": 12,
+      "min_date": "2020-03-25",
+      "years_below_30": [
+        "1987",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2015",
+        "2020",
+        "2022",
+        "2025"
+      ]
+    },
+    "60.0": {
+      "windows": 514,
+      "exact": 513,
+      "below_30": 12,
+      "at_least_30": 502,
+      "undecided": 0,
+      "min_upper": 15,
+      "min_date": "2020-03-25",
+      "years_below_30": [
+        "1987",
+        "1988",
+        "2008",
+        "2009",
+        "2011",
+        "2020"
+      ]
+    },
+    "90.0": {
+      "windows": 512,
+      "exact": 512,
+      "below_30": 11,
+      "at_least_30": 501,
+      "undecided": 0,
+      "min_upper": 16,
+      "min_date": "2020-04-08",
+      "years_below_30": [
+        "2008",
+        "2009",
+        "2011",
+        "2020"
+      ]
+    },
+    "120.0": {
+      "windows": 511,
+      "exact": 511,
+      "below_30": 11,
+      "at_least_30": 500,
+      "undecided": 0,
+      "min_upper": 21,
+      "min_date": "2020-07-20",
+      "years_below_30": [
+        "2009",
+        "2011",
+        "2012",
+        "2020"
+      ]
+    }
+  },
+  "bootstrap": {
+    "1987-10-29": {
+      "draws": 100,
+      "exact": 97,
+      "p5": 15.8,
+      "median": 23.0,
+      "p95": 107.19999999999999,
+      "below_30": 67,
+      "at_least_30": 33,
+      "undecided": 0,
+      "share_below_30": 0.67
+    },
+    "1993-01-05": {
+      "draws": 100,
+      "exact": 100,
+      "p5": 217.8,
+      "median": 285.0,
+      "p95": 352.29999999999995,
+      "below_30": 0,
+      "at_least_30": 100,
+      "undecided": 0,
+      "share_below_30": 0.0
+    },
+    "1995-03-23": {
+      "draws": 100,
+      "exact": 100,
+      "p5": 216.95,
+      "median": 289.0,
+      "p95": 368.0,
+      "below_30": 0,
+      "at_least_30": 100,
+      "undecided": 0,
+      "share_below_30": 0.0
+    },
+    "2006-02-15": {
+      "draws": 100,
+      "exact": 100,
+      "p5": 136.95,
+      "median": 178.0,
+      "p95": 220.0,
+      "below_30": 0,
+      "at_least_30": 100,
+      "undecided": 0,
+      "share_below_30": 0.0
+    },
+    "2008-12-10": {
+      "draws": 100,
+      "exact": 100,
+      "p5": 14.95,
+      "median": 18.0,
+      "p95": 21.049999999999997,
+      "below_30": 100,
+      "at_least_30": 0,
+      "undecided": 0,
+      "share_below_30": 1.0
+    },
+    "2011-10-19": {
+      "draws": 100,
+      "exact": 100,
+      "p5": 11.0,
+      "median": 16.5,
+      "p95": 27.0,
+      "below_30": 99,
+      "at_least_30": 1,
+      "undecided": 0,
+      "share_below_30": 0.99
+    },
+    "2017-11-24": {
+      "draws": 100,
+      "exact": 100,
+      "p5": 152.75,
+      "median": 196.0,
+      "p95": 228.0,
+      "below_30": 0,
+      "at_least_30": 100,
+      "undecided": 0,
+      "share_below_30": 0.0
+    },
+    "2020-03-18": {
+      "draws": 100,
+      "exact": 100,
+      "p5": 8.0,
+      "median": 13.0,
+      "p95": 68.14999999999999,
+      "below_30": 82,
+      "at_least_30": 18,
+      "undecided": 0,
+      "share_below_30": 0.82
+    }
+  }
+}

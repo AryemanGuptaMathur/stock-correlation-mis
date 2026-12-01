@@ -1,0 +1,22 @@
+{
+  "n_windows": 256,
+  "n_seeds": 20,
+  "seed0": 20260706,
+  "single_range": {
+    "median": 2.0,
+    "max": 8,
+    "share_zero": 0.246
+  },
+  "best3_range": {
+    "median": 1.0,
+    "max": 5,
+    "share_zero": 0.418
+  },
+  "paper_alpha_low_within_single_range": 251,
+  "exact_windows": {
+    "n": 57,
+    "best_single_equals_exact": 21,
+    "max_shortfall_best_single": 6
+  },
+  "runtime_s": 83.4
+}

@@ -1,0 +1,244 @@
+{
+  "windows": 2054,
+  "exact": 2054,
+  "verify_failures": 0,
+  "n_range": [
+    476,
+    496,
+    505
+  ],
+  "density_range": [
+    0.0017,
+    0.9538
+  ],
+  "alpha_range": [
+    12,
+    417
+  ],
+  "alpha_min_date": "2020-03-18",
+  "alpha_max_date": "1993-01-05",
+  "sub30": {
+    "below": 53,
+    "atleast": 2001,
+    "below_alpha_range": [
+      12,
+      29
+    ],
+    "runs": [
+      {
+        "start": "1987-10-22",
+        "end": "1987-11-27",
+        "windows": 6,
+        "n_exact_basis": 1
+      },
+      {
+        "start": "1987-12-11",
+        "end": "1987-12-18",
+        "windows": 2,
+        "n_exact_basis": 2
+      },
+      {
+        "start": "1988-01-05",
+        "end": "1988-01-12",
+        "windows": 2,
+        "n_exact_basis": 2
+      },
+      {
+        "start": "2008-10-14",
+        "end": "2009-01-16",
+        "windows": 14,
+        "n_exact_basis": 4
+      },
+      {
+        "start": "2010-07-22",
+        "end": "2010-07-22",
+        "windows": 1,
+        "n_exact_basis": 1
+      },
+      {
+        "start": "2011-08-09",
+        "end": "2011-11-09",
+        "windows": 14,
+        "n_exact_basis": 0
+      },
+      {
+        "start": "2020-03-11",
+        "end": "2020-06-12",
+        "windows": 14,
+        "n_exact_basis": 2
+      }
+    ]
+  },
+  "solve_time": {
+    "median": 0.12,
+    "max": 101.31,
+    "max_date": "1988-01-26",
+    "total": 2336.9,
+    "under_1s": 1559,
+    "under_10s": 2015
+  },
+  "certification": {
+    "witness": 90,
+    "lp_tight": 542,
+    "two_exact_methods": 57,
+    "witness_or_lp": 542
+  },
+  "greedy_gap": {
+    "zero": 357,
+    "share_zero": 0.174,
+    "mean": 2.51,
+    "max": 9,
+    "q50": 2.0,
+    "q90": 5.0,
+    "q99": 7.0,
+    "max_date": "2021-04-14"
+  },
+  "cover_gap": {
+    "zero": 90,
+    "share_zero": 0.044,
+    "mean": 7.11,
+    "max": 19,
+    "q50": 7.0,
+    "q90": 12.0,
+    "q99": 15.0,
+    "max_date": "1988-01-26"
+  },
+  "cert_gap": {
+    "median": 10.0,
+    "max": 23
+  },
+  "share_of_gap_on_upper_side": 0.739,
+  "matching": {
+    "n_minus_nu_equals_ceiling": 5,
+    "excess_over_alpha_min": 1,
+    "excess_over_alpha_median": 95.0,
+    "equals_alpha": 0
+  },
+  "tiebreak": {
+    "n_windows": 256,
+    "n_seeds": 20,
+    "seed0": 20260706,
+    "single_range": {
+      "median": 2.0,
+      "max": 8,
+      "share_zero": 0.246
+    },
+    "best3_range": {
+      "median": 1.0,
+      "max": 5,
+      "share_zero": 0.418
+    },
+    "paper_alpha_low_within_single_range": 251,
+    "exact_windows": {
+      "n": 57,
+      "best_single_equals_exact": 21,
+      "max_shortfall_best_single": 6
+    },
+    "runtime_s": 83.4
+  },
+  "deletion": {
+    "n_windows": 2054,
+    "deletion_lb": {
+      "min": 34,
+      "median": 106.0,
+      "max": 123
+    },
+    "deletion_lb_min_date": "1994-02-03",
+    "windows_lb_at_least_10": 2054,
+    "greedy_gap_max": 9,
+    "cover_gap_max": 19,
+    "max_gap": 19,
+    "windows_lb_exceeds_both_gaps": 2054
+  },
+  "one_factor": {
+    "n_windows": 2054,
+    "greedy_check_failures": 0,
+    "nonpos": {
+      "median": 3.0,
+      "max": 130,
+      "windows_over_1pct": 886,
+      "windows_with_negative_part_edges": 0
+    },
+    "jaccard": {
+      "min": 0.0,
+      "median": 0.28635,
+      "max": 0.9771
+    },
+    "fit_in_bracket": 0,
+    "fit_above_ceiling": 2054,
+    "fit_below_constructed": 0,
+    "rel_dev_from_bracket_midpoint": {
+      "median": 1.516,
+      "q10": 0.464,
+      "q90": 2.68
+    },
+    "exact_windows": {
+      "n": 57,
+      "diff_min": 16,
+      "diff_median": 57.0,
+      "diff_max": 156,
+      "abs_diff_median": 57.0
+    },
+    "runtime_s": 30.6
+  },
+  "max_degree": {
+    "median": 169.0,
+    "share_at_least_100": 0.692
+  },
+  "one_factor_full": {
+    "windows": 2054,
+    "diff_min": 16,
+    "diff_median": 228.0,
+    "diff_max": 357,
+    "ratio_median": 2.57,
+    "fit_more_edges": 120
+  },
+  "dense_clique": {
+    "density_min": 0.5,
+    "n_windows": 130,
+    "n_agree": 130,
+    "all_independent": true,
+    "max_seconds": 41.15,
+    "median_seconds": 0.295
+  },
+  "lp_cert": {
+    "n_windows": 2054,
+    "invalid_bounds": 0,
+    "lp_tight": 542,
+    "not_tight": 1512,
+    "not_tight_gap": {
+      "max": 14,
+      "density_range": [
+        0.006,
+        0.953
+      ]
+    },
+    "sweep_v1_optimal_compared": 679,
+    "sweep_v1_disagreements": 0,
+    "runtime_s": 58.5
+  },
+  "bootstrap_mc_se_pp": {
+    "1987-10-29": 4.7,
+    "1993-01-05": 0.0,
+    "1995-03-23": 0.0,
+    "2006-02-15": 0.0,
+    "2008-12-10": 0.0,
+    "2011-10-19": 1.0,
+    "2017-11-24": 0.0,
+    "2020-03-18": 3.8
+  },
+  "highs": {
+    "n_windows": 2054,
+    "statuses": {
+      "OPTIMAL": 2054
+    },
+    "n_agree": 2054,
+    "n_disagree": 0,
+    "all_sets_independent": true,
+    "median_seconds": 0.655,
+    "max_seconds": 246.83,
+    "limit_s": 600.0,
+    "scipy": "1.18.0",
+    "runtime_s": 1357.4
+  }
+}

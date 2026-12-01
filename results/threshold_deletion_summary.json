@@ -1,0 +1,16 @@
+{
+  "n_windows": 57,
+  "lemma2a_violations": 0,
+  "B_t": {
+    "min": 374,
+    "median": 435.0,
+    "max": 457
+  },
+  "B_t_share_of_n": {
+    "min": 0.759,
+    "max": 0.929
+  },
+  "greedy_gap_max": 6,
+  "cover_gap_max": 7,
+  "runtime_s": 12.4
+}

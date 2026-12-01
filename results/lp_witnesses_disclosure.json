@@ -1,0 +1,12 @@
+{
+  "windows": 542,
+  "edge_share_median": 0.38,
+  "edge_share_max": 0.84,
+  "max_window": {
+    "date": "2011-09-28",
+    "edges_recovered": 99241,
+    "edges": 118168
+  },
+  "edges_recovered_total": 784291,
+  "edges_total": 1654720
+}

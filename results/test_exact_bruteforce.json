@@ -1,0 +1,18 @@
+{
+  "lemma1_threshold_graphs": 300,
+  "lemma1_failures": 0,
+  "n_cases": 203,
+  "n_random": 200,
+  "seed": 20260706,
+  "max_n": 14,
+  "failures": 0,
+  "fail_detail": [],
+  "path_abcd_alpha": 2,
+  "networkx": "3.6.1",
+  "methods": [
+    "clique_complement",
+    "cpsat_edge_clique_cover_plus_partition",
+    "highs_same_model"
+  ],
+  "python": "3.14.4"
+}

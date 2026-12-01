@@ -1,0 +1,14 @@
+{
+  "n_windows": 2054,
+  "deletion_lb": {
+    "min": 34,
+    "median": 106.0,
+    "max": 123
+  },
+  "deletion_lb_min_date": "1994-02-03",
+  "windows_lb_at_least_10": 2054,
+  "greedy_gap_max": 9,
+  "cover_gap_max": 19,
+  "max_gap": 19,
+  "windows_lb_exceeds_both_gaps": 2054
+}

@@ -1,0 +1,23 @@
+{
+  "windows": 2054,
+  "margin_median": 3.672642511082236e-06,
+  "margin_max": 0.00042408221830664283,
+  "margin_max_rounded_up": 0.0005,
+  "median_pairs_within_0.001": 191.0,
+  "median_pairs_within_0.005": 944.5,
+  "median_pairs_within_0.01": 1880.5,
+  "median_pairs_within_0.02": 3769.5,
+  "min_pairs_within_0.001": 3,
+  "min_pairs_within_0.005": 31,
+  "min_pairs_within_0.01": 65,
+  "min_pairs_within_0.02": 123,
+  "sampled": 206,
+  "rank_min": 59,
+  "rank_max": 59,
+  "k_exact_graph_min": 59,
+  "k_exact_graph_median": 59.0,
+  "k_exact_graph_max": 59,
+  "k_exact_graph_eq_rank": 206,
+  "k_within_margin_median": 59.0,
+  "k_within_margin_min": 59
+}

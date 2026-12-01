@@ -1,0 +1,28 @@
+diff --git a/Makefile b/Makefile
+index 0790eb0..3484d12 100755
+--- a/Makefile
++++ b/Makefile
+@@ -11,12 +11,12 @@ all: pmc
+ 
+ #OPTFLAGS    = -g -D _GLIBCXX_DEBUG
+ OPTFLAGS    = -O3
+-CFLAGS      = $(OPTFLAGS) -fPIC
++CFLAGS      = $(OPTFLAGS) -fPIC -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include
+ #CFLAGS 		+= -D_GLIBCXX_PARALLEL 
+ #CFLAGS 		+= -floop-parallelize-all -ftree-loop-distribution
+ 
+ 
+-CXX          = g++
++CXX = clang++
+ H_FILES     = pmc.h
+ 
+ 
+@@ -39,7 +39,7 @@ PMC_MAIN			   = pmc_driver.cpp
+ OBJ_PMC	= $(PMC_MAIN:%.cpp=%.o) $(IO_SRC) $(PMC_SRC) $(BOUND_LIB_SRC)
+ $(OBJ_PMC): $(H_FILES) Makefile
+ pmc: $(OBJ_PMC) $(H_FILES)
+-	$(CXX) $(CFLAGS) -o pmc $(OBJ_PMC) -fopenmp
++	$(CXX) $(CFLAGS) -o pmc $(OBJ_PMC) -L/opt/homebrew/opt/libomp/lib -lomp
+ 	
+ libpmc.so: $(IO_SRC) $(PMC_SRC) $(BOUND_LIB_SRC) $(H_FILES) pmc_lib.cpp
+ 	$(CXX) -static-libstdc++ $(CFLAGS) -shared -o libpmc.so \

@@ -1,0 +1,14 @@
+{
+  "sample": "every 10th window in date order",
+  "selftest_graphs": 184,
+  "selftest_failures": 0,
+  "n_windows": 206,
+  "solved": 206,
+  "agree": 206,
+  "disagree": 0,
+  "all_independent": true,
+  "median_seconds": 0.0865,
+  "max_seconds": 585.117,
+  "limit_s": 600.0,
+  "kamis_commit": "2e4b3861b8063f05e8520434b97ce59e21ca49e7"
+}

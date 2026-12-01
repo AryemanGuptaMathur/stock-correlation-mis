@@ -1,0 +1,17 @@
+{
+  "n_windows": 57,
+  "n_optimal": 57,
+  "statuses": {
+    "OPTIMAL": 57
+  },
+  "n_agree": 57,
+  "n_disagree": 0,
+  "all_sets_independent": true,
+  "median_seconds": 1.25,
+  "max_seconds": 61.14,
+  "time_limit_s": 600.0,
+  "workers": 1,
+  "ortools": "9.15.6755",
+  "python": "3.14.4",
+  "runtime_s": 290.2
+}

@@ -1,0 +1,12 @@
+{
+  "windows": 30,
+  "valid": 30,
+  "invalid": [],
+  "theta_minus_alpha": {
+    "median": 0.10385000000000133,
+    "max": 2.498199999999997
+  },
+  "share_of_partition_gap_closed_by_theta": 0.947,
+  "floor_theta_equals_alpha": 28,
+  "eps": 1e-05
+}

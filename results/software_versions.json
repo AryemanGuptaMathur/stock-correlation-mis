@@ -1,0 +1,28 @@
+{
+  "python": "3.14.4",
+  "numpy": "2.5.1",
+  "pandas": "3.0.3",
+  "scipy": "1.18.0",
+  "highs": "bundled with SciPy 1.18.0",
+  "networkx": "3.6.1",
+  "ortools": "9.15.6755",
+  "kamis_commit": "2e4b3861b8063f05e8520434b97ce59e21ca49e7",
+  "kamis_patch": "src/kamis_print_status.patch",
+  "kamis_build": "Release, Apple clang 16.0.0, Homebrew libomp",
+  "pmc_commit": "06594a0ee1cde5a04f1679aff28072668da96062",
+  "pmc_patch": "src/pmc_build.patch",
+  "pmc_options": "-a 0 -t 1 (exact search, one thread)",
+  "vcsolver_commit": "e6f6bb2590d0e344cab3766a7d6d14741fbfe7c8",
+  "java": "openjdk version \"21.0.5\" 2024-10-15 LTS",
+  "cvxpy_env": ".venv (cvxpy 1.9.3, SCS)",
+  "cpsat_settings": "num_workers=1, linearization_level=2, random_seed default 0 (deterministic with one worker)",
+  "highs_settings": "time_limit=600, mip_rel_gap=0, default threads",
+  "seeds": {
+    "greedy_pipeline": 20260706,
+    "bootstrap": "np.random.default_rng([20260706, end_index, draw])",
+    "edge_stability_reps": 20261022,
+    "benchmark_null": 20261022,
+    "tiebreak": 20260706
+  },
+  "hardware": "Apple M3 Pro, 12 cores, 18 GB"
+}

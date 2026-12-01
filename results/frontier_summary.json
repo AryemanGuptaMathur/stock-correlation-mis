@@ -1,0 +1,93 @@
+{
+  "n_windows": 30,
+  "limit_s": 120,
+  "concurrent": 3,
+  "clique_optimal": 9,
+  "cpsat_optimal": 23,
+  "either_optimal": 24,
+  "both_optimal": 8,
+  "disagreements": 0,
+  "by_decile": [
+    {
+      "decile": 0,
+      "density_min": 0.0029153082425207,
+      "density_max": 0.0065773548683276,
+      "clique_opt": 2,
+      "cpsat_opt": 3,
+      "cpsat_time_max": 0.0
+    },
+    {
+      "decile": 1,
+      "density_min": 0.0091462925851703,
+      "density_max": 0.0161846333625474,
+      "clique_opt": 2,
+      "cpsat_opt": 3,
+      "cpsat_time_max": 0.01
+    },
+    {
+      "decile": 2,
+      "density_min": 0.0188034188034188,
+      "density_max": 0.0266989890994244,
+      "clique_opt": 0,
+      "cpsat_opt": 3,
+      "cpsat_time_max": 5.53
+    },
+    {
+      "decile": 3,
+      "density_min": 0.0310780344718915,
+      "density_max": 0.0406697211380734,
+      "clique_opt": 1,
+      "cpsat_opt": 2,
+      "cpsat_time_max": 120.0
+    },
+    {
+      "decile": 4,
+      "density_min": 0.0480327828464905,
+      "density_max": 0.0652411208862821,
+      "clique_opt": 0,
+      "cpsat_opt": 3,
+      "cpsat_time_max": 49.46
+    },
+    {
+      "decile": 5,
+      "density_min": 0.0758769484376136,
+      "density_max": 0.1024246328061009,
+      "clique_opt": 0,
+      "cpsat_opt": 2,
+      "cpsat_time_max": 120.0
+    },
+    {
+      "decile": 6,
+      "density_min": 0.1166921205950562,
+      "density_max": 0.1523126574434008,
+      "clique_opt": 0,
+      "cpsat_opt": 1,
+      "cpsat_time_max": 120.0
+    },
+    {
+      "decile": 7,
+      "density_min": 0.1705490981963927,
+      "density_max": 0.2166262636257194,
+      "clique_opt": 0,
+      "cpsat_opt": 1,
+      "cpsat_time_max": 120.0
+    },
+    {
+      "decile": 8,
+      "density_min": 0.2387012840092765,
+      "density_max": 0.3251629195177582,
+      "clique_opt": 1,
+      "cpsat_opt": 2,
+      "cpsat_time_max": 120.0
+    },
+    {
+      "decile": 9,
+      "density_min": 0.4099960079840319,
+      "density_max": 0.8194118605408928,
+      "clique_opt": 3,
+      "cpsat_opt": 3,
+      "cpsat_time_max": 86.26
+    }
+  ],
+  "runtime_s": 1498.7
+}

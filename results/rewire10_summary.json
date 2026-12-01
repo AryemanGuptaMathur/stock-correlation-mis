@@ -1,0 +1,89 @@
+{
+  "windows": 206,
+  "chains": 2060,
+  "real_alpha_wrong": 0,
+  "disagree": 0,
+  "degrees_not_equal": 0,
+  "vcsp_unfinished": 0,
+  "vcs_unfinished": 0,
+  "plateau_max_abs_change": 0.0358920618286613,
+  "edge_turnover": {
+    "min": 0.0128,
+    "median": 0.65505
+  },
+  "nonedge_turnover": {
+    "min": 0.0018,
+    "median": 0.049600000000000005
+  },
+  "real_branches": {
+    "median": 0.0,
+    "max": 1890.0,
+    "zero": 112
+  },
+  "chain_branches": {
+    "median": 0.0,
+    "max": 6404.0,
+    "zero": 1420
+  },
+  "chains_more_branches_than_real": 347,
+  "transitivity_real_median": 0.5307999999999999,
+  "transitivity_chain_median": 0.2952,
+  "root_removed_real_median": 0.8639,
+  "root_removed_chain_median": 1.005,
+  "sparser_side_turnover": {
+    "min": 0.18260410479772982,
+    "median": 0.6550719005052468
+  },
+  "accept_rate_median": 0.4402199940137683,
+  "real_zero_branch_windows": 112,
+  "windows_with_a_chain_above_real": 61,
+  "vcsp_runtime_max": 5.46,
+  "vcs_seconds_max": 6.13,
+  "by_density_quintile": {
+    "1": {
+      "windows": 42,
+      "density_max": 0.016377,
+      "real_branches_median": 0.0,
+      "chain_branches_median": 0.0,
+      "chain_branches_max": 0.0,
+      "edge_turnover_median": 0.89525,
+      "nonedge_turnover_median": 0.0062
+    },
+    "2": {
+      "windows": 42,
+      "density_max": 0.045332,
+      "real_branches_median": 0.0,
+      "chain_branches_median": 0.0,
+      "chain_branches_max": 2665.0,
+      "edge_turnover_median": 0.7832,
+      "nonedge_turnover_median": 0.0234
+    },
+    "3": {
+      "windows": 42,
+      "density_max": 0.121877,
+      "real_branches_median": 0.0,
+      "chain_branches_median": 0.0,
+      "chain_branches_max": 1673.0,
+      "edge_turnover_median": 0.65505,
+      "nonedge_turnover_median": 0.049600000000000005
+    },
+    "4": {
+      "windows": 42,
+      "density_max": 0.222798,
+      "real_branches_median": 25.5,
+      "chain_branches_median": 0.0,
+      "chain_branches_max": 6404.0,
+      "edge_turnover_median": 0.4877,
+      "nonedge_turnover_median": 0.09575
+    },
+    "5": {
+      "windows": 42,
+      "density_max": 0.952543,
+      "real_branches_median": 47.5,
+      "chain_branches_median": 5.0,
+      "chain_branches_max": 1461.0,
+      "edge_turnover_median": 0.2759,
+      "nonedge_turnover_median": 0.17225000000000001
+    }
+  }
+}

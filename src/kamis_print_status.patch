@@ -1,0 +1,14 @@
+diff --git a/wmis/app/branch_reduce.cpp b/wmis/app/branch_reduce.cpp
+index 3d95718..7fae9ae 100644
+--- a/wmis/app/branch_reduce.cpp
++++ b/wmis/app/branch_reduce.cpp
+@@ -92,7 +92,8 @@ int main(int argn, char **argv) {
+         auto start = std::chrono::system_clock::now();
+ 
+         branch_and_reduce_algorithm reducer(G, mis_config);
+-        reducer.run_branch_reduce();
++        bool solved_to_optimality = reducer.run_branch_reduce();
++        std::cout << "solved_to_optimality " << solved_to_optimality << "\n";
+         NodeWeight MWIS_weight = reducer.get_is_weight();
+ 
+         auto end = std::chrono::system_clock::now();

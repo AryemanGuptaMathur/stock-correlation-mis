@@ -1,0 +1,21 @@
+{
+  "hidaka2023": {
+    "source": "arXiv:2308.04769v1 HTML, Sec. 4 and Appendix B, read 2026-11-29",
+    "exact_solver": "OR-tools 9.4.1874 (branch-and-cut, per the paper)",
+    "exact_graphs": 20,
+    "exact_sizes": [
+      99,
+      222
+    ],
+    "graphs_per_size": 10,
+    "threshold": 0.25,
+    "timeout_hours": 10,
+    "first_size_timed_out": 952,
+    "largest_universe": 2026
+  },
+  "vizgunov2012": {
+    "source": "Journal of the New Economic Association no. 3(15), 2012, pp. 66-81; full text read 2026-11-29",
+    "method": "Carraghan-Pardalos exact maximum clique algorithm applied to the complement graph (printed p. 72)",
+    "results": "Table 3, maximum independent sets at several cutoffs near zero (e.g. size 9 at 0.05 for Russia, 45 for the US)"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "B": 1000,
+  "reps": 20,
+  "scheme": "stationary bootstrap, mean block 7",
+  "all_optimal": true,
+  "windows": {
+    "1987-10-29": {
+      "0.75": {
+        "alpha": 23,
+        "min": 44,
+        "median": 51.0,
+        "max": 58,
+        "reps_below_30": 0,
+        "edges_stable_min": 64381,
+        "edges_stable_max": 72194
+      },
+      "0.9": {
+        "alpha": 23,
+        "min": 131,
+        "median": 155.0,
+        "max": 165,
+        "reps_below_30": 0,
+        "edges_stable_min": 12950,
+        "edges_stable_max": 20022
+      }
+    },
+    "1993-01-05": {
+      "0.75": {
+        "alpha": 417,
+        "min": 455,
+        "median": 456.0,
+        "max": 457,
+        "reps_below_30": 0,
+        "edges_stable_min": 80,
+        "edges_stable_max": 84
+      },
+      "0.9": {
+        "alpha": 417,
+        "min": 475,
+        "median": 476.0,
+        "max": 478,
+        "reps_below_30": 0,
+        "edges_stable_min": 42,
+        "edges_stable_max": 46
+      }
+    },
+    "2002-10-15": {
+      "0.75": {
+        "alpha": 73,
+        "min": 102,
+        "median": 103.0,
+        "max": 105,
+        "reps_below_30": 0,
+        "edges_stable_min": 35167,
+        "edges_stable_max": 35825
+      },
+      "0.9": {
+        "alpha": 73,
+        "min": 129,
+        "median": 132.5,
+        "max": 134,
+        "reps_below_30": 0,
+        "edges_stable_min": 23658,
+        "edges_stable_max": 24590
+      }
+    },
+    "2008-12-10": {
+      "0.75": {
+        "alpha": 20,
+        "min": 27,
+        "median": 28.0,
+        "max": 29,
+        "reps_below_30": 20,
+        "edges_stable_min": 86431,
+        "edges_stable_max": 87484
+      },
+      "0.9": {
+        "alpha": 20,
+        "min": 40,
+        "median": 41.0,
+        "max": 42,
+        "reps_below_30": 0,
+        "edges_stable_min": 72043,
+        "edges_stable_max": 73414
+      }
+    },
+    "2011-10-19": {
+      "0.75": {
+        "alpha": 16,
+        "min": 21,
+        "median": 22.0,
+        "max": 23,
+        "reps_below_30": 20,
+        "edges_stable_min": 111128,
+        "edges_stable_max": 112122
+      },
+      "0.9": {
+        "alpha": 16,
+        "min": 30,
+        "median": 31.0,
+        "max": 32,
+        "reps_below_30": 0,
+        "edges_stable_min": 101129,
+        "edges_stable_max": 102563
+      }
+    },
+    "2015-10-05": {
+      "0.75": {
+        "alpha": 45,
+        "min": 70,
+        "median": 72.0,
+        "max": 74,
+        "reps_below_30": 0,
+        "edges_stable_min": 46701,
+        "edges_stable_max": 50057
+      },
+      "0.9": {
+        "alpha": 45,
+        "min": 100,
+        "median": 102.5,
+        "max": 105,
+        "reps_below_30": 0,
+        "edges_stable_min": 25478,
+        "edges_stable_max": 28463
+      }
+    },
+    "2017-12-08": {
+      "0.75": {
+        "alpha": 246,
+        "min": 312,
+        "median": 315.0,
+        "max": 317,
+        "reps_below_30": 0,
+        "edges_stable_min": 1035,
+        "edges_stable_max": 1084
+      },
+      "0.9": {
+        "alpha": 246,
+        "min": 357,
+        "median": 359.5,
+        "max": 362,
+        "reps_below_30": 0,
+        "edges_stable_min": 624,
+        "edges_stable_max": 666
+      }
+    },
+    "2020-03-18": {
+      "0.75": {
+        "alpha": 12,
+        "min": 21,
+        "median": 23.0,
+        "max": 24,
+        "reps_below_30": 20,
+        "edges_stable_min": 99411,
+        "edges_stable_max": 102971
+      },
+      "0.9": {
+        "alpha": 12,
+        "min": 54,
+        "median": 56.0,
+        "max": 62,
+        "reps_below_30": 0,
+        "edges_stable_min": 57848,
+        "edges_stable_max": 64765
+      }
+    }
+  }
+}

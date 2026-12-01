@@ -1,0 +1,14 @@
+{
+  "n_windows": 2054,
+  "statuses": {
+    "OPTIMAL": 2054
+  },
+  "n_agree": 2054,
+  "n_disagree": 0,
+  "all_sets_independent": true,
+  "median_seconds": 0.655,
+  "max_seconds": 246.83,
+  "limit_s": 600.0,
+  "scipy": "1.18.0",
+  "runtime_s": 1357.4
+}

@@ -1,0 +1,25 @@
+{
+  "n_windows": 30,
+  "solved_first_pass": 24,
+  "solved_after_second_pass": 25,
+  "open_windows": [
+    "2004-11-30",
+    "2003-10-27",
+    "2003-07-03",
+    "2007-10-31",
+    "2008-02-12"
+  ],
+  "open_gap_range": [
+    8,
+    15
+  ],
+  "open_density_range": [
+    0.041,
+    0.217
+  ],
+  "first_pass_open_density_range": [
+    0.041,
+    0.217
+  ],
+  "second_pass_limit_s": 1800.0
+}

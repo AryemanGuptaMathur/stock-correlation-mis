@@ -1,0 +1,39 @@
+{
+  "kernel_real": {
+    "windows": 30,
+    "removed_share_median": 0.682,
+    "removed_share_min": 0.272,
+    "kept_more_than_half": 6,
+    "kept_share_max": 0.728
+  },
+  "rewire2_swap_limit_hit": {
+    "graphs": 15,
+    "windows": [
+      "2009-11-16",
+      "2010-07-15",
+      "2015-09-14",
+      "2016-07-28",
+      "2022-09-30"
+    ]
+  },
+  "ablation_level1": {
+    "runs": 618,
+    "finished": 510,
+    "median_branches_finished": 56457.0,
+    "median_seconds_finished": 2.2235
+  },
+  "sgm_ratios": {
+    "cpsat/vcs": 3.17,
+    "highs/vcs": 6.0,
+    "kamis/vcs": 12.5,
+    "pmc/vcs": 11.0,
+    "highs/cpsat": 1.89,
+    "kamis/highs": 2.08
+  },
+  "theta_seconds": {
+    "min": 79.2,
+    "median": 521.35,
+    "max": 2356.3
+  },
+  "kamis_null_max_seconds": 1340.198
+}

@@ -1,0 +1,171 @@
+{
+  "graphs": 420,
+  "disagree": 0,
+  "vcsp_unfinished": 0,
+  "population_graphs": 210,
+  "population_zero_branch": 210,
+  "population_density_max": 0.930894,
+  "sample_graphs": 210,
+  "sample_zero_branch": 114,
+  "sample_branches_max": 4163.0,
+  "sample_branches_median": 0.0,
+  "sample_density_max": 0.880425,
+  "sample_margin_median": 3.126686658749822e-06,
+  "sample_margin_max": 0.0004716720028372,
+  "by_cell": [
+    {
+      "graph": "population",
+      "r": 1,
+      "sign": "pos",
+      "density_med": 0.28310250000000003,
+      "branches_med": 0.0,
+      "branches_max": 0.0,
+      "zero_branch": 30,
+      "n": 30,
+      "transitivity_med": 0.87695
+    },
+    {
+      "graph": "population",
+      "r": 3,
+      "sign": "market",
+      "density_med": 0.063006,
+      "branches_med": 0.0,
+      "branches_max": 0.0,
+      "zero_branch": 30,
+      "n": 30,
+      "transitivity_med": 0.6048
+    },
+    {
+      "graph": "population",
+      "r": 3,
+      "sign": "pos",
+      "density_med": 0.0922405,
+      "branches_med": 0.0,
+      "branches_max": 0.0,
+      "zero_branch": 30,
+      "n": 30,
+      "transitivity_med": 0.6493
+    },
+    {
+      "graph": "population",
+      "r": 5,
+      "sign": "market",
+      "density_med": 0.014673,
+      "branches_med": 0.0,
+      "branches_max": 0.0,
+      "zero_branch": 30,
+      "n": 30,
+      "transitivity_med": 0.4451
+    },
+    {
+      "graph": "population",
+      "r": 5,
+      "sign": "pos",
+      "density_med": 0.053042,
+      "branches_med": 0.0,
+      "branches_max": 0.0,
+      "zero_branch": 30,
+      "n": 30,
+      "transitivity_med": 0.563
+    },
+    {
+      "graph": "population",
+      "r": 10,
+      "sign": "market",
+      "density_med": 0.000938,
+      "branches_med": 0.0,
+      "branches_max": 0.0,
+      "zero_branch": 30,
+      "n": 30,
+      "transitivity_med": 0.2393
+    },
+    {
+      "graph": "population",
+      "r": 10,
+      "sign": "pos",
+      "density_med": 0.018849499999999998,
+      "branches_med": 0.0,
+      "branches_max": 0.0,
+      "zero_branch": 30,
+      "n": 30,
+      "transitivity_med": 0.46585
+    },
+    {
+      "graph": "sample",
+      "r": 1,
+      "sign": "pos",
+      "density_med": 0.327555,
+      "branches_med": 23.5,
+      "branches_max": 173.0,
+      "zero_branch": 8,
+      "n": 30,
+      "transitivity_med": 0.6878
+    },
+    {
+      "graph": "sample",
+      "r": 3,
+      "sign": "market",
+      "density_med": 0.10159499999999999,
+      "branches_med": 0.0,
+      "branches_max": 93.0,
+      "zero_branch": 19,
+      "n": 30,
+      "transitivity_med": 0.47935
+    },
+    {
+      "graph": "sample",
+      "r": 3,
+      "sign": "pos",
+      "density_med": 0.1558515,
+      "branches_med": 4.5,
+      "branches_max": 399.0,
+      "zero_branch": 14,
+      "n": 30,
+      "transitivity_med": 0.5329
+    },
+    {
+      "graph": "sample",
+      "r": 5,
+      "sign": "market",
+      "density_med": 0.035988,
+      "branches_med": 0.0,
+      "branches_max": 187.0,
+      "zero_branch": 20,
+      "n": 30,
+      "transitivity_med": 0.35965
+    },
+    {
+      "graph": "sample",
+      "r": 5,
+      "sign": "pos",
+      "density_med": 0.0773105,
+      "branches_med": 0.0,
+      "branches_max": 353.0,
+      "zero_branch": 16,
+      "n": 30,
+      "transitivity_med": 0.4041
+    },
+    {
+      "graph": "sample",
+      "r": 10,
+      "sign": "market",
+      "density_med": 0.010998,
+      "branches_med": 0.0,
+      "branches_max": 139.0,
+      "zero_branch": 22,
+      "n": 30,
+      "transitivity_med": 0.23370000000000002
+    },
+    {
+      "graph": "sample",
+      "r": 10,
+      "sign": "pos",
+      "density_med": 0.0809135,
+      "branches_med": 1.5,
+      "branches_max": 4163.0,
+      "zero_branch": 15,
+      "n": 30,
+      "transitivity_med": 0.3895
+    }
+  ]
+}

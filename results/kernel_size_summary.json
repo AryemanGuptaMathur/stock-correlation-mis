@@ -1,0 +1,70 @@
+{
+  "gnp": {
+    "kernel_empty": 2,
+    "kernel_n_median": 495.0,
+    "kernel_n_max": 502,
+    "kernel_share_median": 1.0,
+    "max_avg_degree_empty_kernel": 2.26,
+    "min_avg_degree_nonempty_kernel": 3.22
+  },
+  "real": {
+    "kernel_empty": 9,
+    "kernel_n_median": 159.0,
+    "kernel_n_max": 356,
+    "kernel_share_median": 0.318,
+    "max_avg_degree_empty_kernel": 13.14,
+    "min_avg_degree_nonempty_kernel": 15.45
+  },
+  "rewire": {
+    "kernel_empty": 16,
+    "kernel_n_median": 0.0,
+    "kernel_n_max": 447,
+    "kernel_share_median": 0.0,
+    "edges_moved_share_min": 0.0481,
+    "edges_moved_share_median": 0.61595,
+    "low_move_windows": [
+      [
+        "2003-07-03",
+        0.152313,
+        0.4407
+      ],
+      [
+        "2021-02-01",
+        0.170549,
+        0.4229
+      ],
+      [
+        "2003-03-11",
+        0.238701,
+        0.357
+      ],
+      [
+        "2009-11-16",
+        0.27992,
+        0.3253
+      ],
+      [
+        "2016-07-28",
+        0.325163,
+        0.2655
+      ],
+      [
+        "2022-09-30",
+        0.409996,
+        0.2827
+      ],
+      [
+        "2015-09-14",
+        0.572486,
+        0.181
+      ],
+      [
+        "2010-07-15",
+        0.819412,
+        0.0481
+      ]
+    ],
+    "max_avg_degree_empty_kernel": 160.96,
+    "min_avg_degree_nonempty_kernel": 15.45
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "windows": 206,
+  "rewired_graphs": 618,
+  "real_kernel": {
+    "empty": 62,
+    "median": 165.5,
+    "max": 356,
+    "share_removed_median": 0.668,
+    "share_removed_min": 0.272,
+    "offset_check_failures": 0
+  },
+  "rewired_kernel": {
+    "empty": 271,
+    "median": 108.0,
+    "max": 452,
+    "larger_than_real": 242
+  },
+  "moved_share": {
+    "min": 0.0128,
+    "median": 0.65505,
+    "below_half": 192,
+    "swap_limit_hit": 63
+  },
+  "solved": {
+    "cpsat": 615,
+    "vcs": 618
+  },
+  "runs": {
+    "cpsat": 618,
+    "vcs": 618
+  },
+  "invalid": 0,
+  "values_disagree": 0,
+  "vcs_max_s": 3.399,
+  "cpsat_max_s": 189.182,
+  "alpha_rewired_minus_real": {
+    "min": 7,
+    "median": 49.0,
+    "max": 92
+  },
+  "moved_at_least_half": {
+    "graphs": 426,
+    "windows": 143,
+    "max_density": 0.208924,
+    "solved_by_vcs": 426,
+    "solved_by_cpsat": 423
+  },
+  "detail": {
+    "moved_below_half": {
+      "graphs": 192,
+      "windows": 66,
+      "min_real_density": 0.12769
+    },
+    "moved_at_least_half": {
+      "graphs": 426,
+      "windows": 143,
+      "real_density_min": 0.002052,
+      "real_density_max": 0.208924,
+      "alpha_minus_real_min": 11,
+      "alpha_minus_real_max": 87,
+      "vcs_solved": 426,
+      "vcs_max_s": 3.399,
+      "kernel_empty": 236,
+      "kernel_larger_than_real": 138,
+      "cpsat_solved": 423,
+      "cpsat_unsolved": 3,
+      "cpsat_unsolved_windows": [
+        "2020-09-29",
+        "2023-05-01"
+      ],
+      "cpsat_unsolved_density": [
+        0.164675,
+        0.164675,
+        0.157964
+      ],
+      "cpsat_real_seconds_those_windows": [
+        1.135,
+        0.476
+      ]
+    },
+    "real_kernel_empty_max_avg_degree": 22.04868154158215
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "density_min": 0.5,
+  "n_windows": 130,
+  "n_agree": 130,
+  "all_independent": true,
+  "max_seconds": 41.15,
+  "median_seconds": 0.295
+}

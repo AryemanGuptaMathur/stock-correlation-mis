@@ -1,0 +1,20 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Five exact solvers on the fixed sample of every tenth window, run one at a time on an otherwise quiet machine with a 600-second limit. Median wall-clock seconds by density decile, with the decile cut points of all 2,054 windows (the online appendix lists the range within each decile); below, the number of windows solved within the limit, the slowest solve, and the shifted geometric mean $\exp(\overline{\log(t+1)})-1$ with an unsolved run counted at 600 seconds. CP-SAT, KaMIS and PMC use one thread, HiGHS and VCSolver their defaults; the CP-SAT setting was chosen on this sample. VCSolver times include starting the Java virtual machine.}\label{tab:solvers}
+\begin{tabular}{rcrrrrrr}\toprule
+Decile & Density & $N$ & CP-SAT & HiGHS & KaMIS & VCSolver & PMC\\\midrule
+1 & 0.0017--0.0075 & 22 & 0.02 & 0.02 & 0.01 & 0.08 & 0.21 \\
+2 & 0.0075--0.0174 & 22 & 0.02 & 0.02 & 0.02 & 0.09 & 0.49 \\
+3 & 0.0174--0.0292 & 19 & 0.03 & 0.03 & 0.02 & 0.09 & 0.54 \\
+4 & 0.0292--0.0445 & 18 & 0.05 & 0.08 & 0.02 & 0.10 & 5.03 \\
+5 & 0.0445--0.0708 & 22 & 0.07 & 0.35 & 0.03 & 0.10 & 2.18 \\
+6 & 0.0708--0.1083 & 16 & 0.24 & 0.81 & 0.49 & 0.13 & 5.49 \\
+7 & 0.1083--0.1612 & 25 & 0.42 & 1.37 & 2.59 & 0.20 & 1.40 \\
+8 & 0.1612--0.2261 & 22 & 1.11 & 2.52 & 8.51 & 0.18 & 0.82 \\
+9 & 0.2261--0.3622 & 20 & 4.09 & 4.59 & 59.38 & 0.35 & 0.39 \\
+10 & 0.3622--0.9538 & 20 & 1.29 & 3.99 & 77.96 & 0.32 & 0.07 \\
+\midrule
+\multicolumn{3}{l}{Solved} & 206 & 206 & 206 & 206 & 204 \\
+\multicolumn{3}{l}{Slowest (s)} & 18.4 & 184.0 & 381.9 & 1.1 & $>$600 \\
+\multicolumn{3}{l}{Shifted geometric mean (s)} & 0.57 & 1.08 & 2.25 & 0.18 & 1.98 \\
+\bottomrule\end{tabular}
+\end{table}

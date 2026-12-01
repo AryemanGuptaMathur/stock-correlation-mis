@@ -1,0 +1,22 @@
+\section{The exact record}\label{sec:results}
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{fig1_exact_record.pdf}
+\caption{(a) Exact independence number of the 2,054 correlation graphs at $\tau=0.5$, log scale; shaded spans mark the runs of windows with $\alpha(G)<30$. (b) Gaps of the two simple bounds in each window: the clique partition minus $\alpha(G)$ (above zero) and the greedy set minus $\alpha(G)$ (below zero).}\label{fig:record}
+\end{figure}
+
+Every one of the 2,054 windows is solved to proven optimality, and the verification script reports no failure. %src: note_numbers.json exact, verify_failures
+The independence number runs from 12, on 18 March 2020, to 417, on 5 January 1993 (Figure~\ref{fig:record}). %src: note_numbers.json alpha_range, alpha_min_date, alpha_max_date
+The median solve takes 0.12 seconds, 2,015 windows take less than ten seconds, and the slowest, 26 January 1988, takes 101 seconds. %src: note_numbers.json solve_time
+These are CP-SAT times with the greedy starting solution, four windows in parallel, excluding model building; Table~A3 of the online appendix breaks them down by density. The sparsest windows solve at once and are almost all LP-certified; the hardest band is the ninth density decile, between 0.23 and 0.36, where the median solve is 3.1 seconds and the linear relaxation never closes the gap on its own. %src: table2_runtime_by_decile.csv decile 9
+
+
+\paragraph{How good the simple bounds are} The greedy set is optimal in 357 windows, 17\% of the sample, and short by 2.5 on average and by at most 9. %src: note_numbers.json greedy_gap
+The clique partition equals $\alpha(G)$ in only 90 windows and is too high by 7.1 on average and by up to 19, on 26 January 1988. %src: note_numbers.json cover_gap
+Of the total distance between the two certificates, 74\% lies above $\alpha(G)$. %src: note_numbers.json share_of_gap_on_upper_side
+So when the bracket is wide, the answer is usually near its bottom: the greedy rule is a good estimate of $\alpha(G)$ on these graphs, and the partition is the certificate worth improving.
+
+
+
+\paragraph{Certification} Three solvers report optimality for every value: CP-SAT and HiGHS, which solve the same formulation built by the same code, and VCSolver, which does not use it and returns the same value with an independent set in all 2,054 windows, in 5.5 minutes in all and at most 2.7 seconds per window. %src: results/highs_exact_summary.json; results/round3_summary.json vcs_all
+Beyond that, 542 windows are LP-certified, every one of the 90 witness-certified windows among them, and all 130 windows of density at least 0.5 have the same value from maximum clique on the complement. %src: note_numbers.json certification, dense_clique; lp_certificate_summary.json

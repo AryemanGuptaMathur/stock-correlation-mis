@@ -1,0 +1,11 @@
+{
+  "windows": 20,
+  "optimal": 20,
+  "agree_kamis": 20,
+  "nohint_median": 4.09,
+  "nohint_max": 17.5,
+  "hint_median": 3.86,
+  "kamis_median": 62.284499999999994,
+  "faster_than_kamis": 20,
+  "ratio_of_medians": 15.2
+}

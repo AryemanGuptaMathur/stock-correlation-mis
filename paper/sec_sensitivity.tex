@@ -1,0 +1,9 @@
+\section{Sensitivity and limits}\label{sec:sensitivity}
+
+Every value above is exact for a stated graph: Pearson correlation over 60 days at $\tau=0.5$. The graph is an estimate, so we also solve it under other cutoffs and window lengths.
+
+\paragraph{Cutoff and window length} On a grid of windows stepped 20 days, 514 at $W=60$, we solve every graph with CP-SAT under a 30-second cap and again with VCSolver under a 300-second cap. VCSolver solves all 3,594 graphs of the seven settings other than $\tau=0.5$, $W=60$, agrees with CP-SAT wherever CP-SAT finished, and lies inside its bracket in the 223 graphs CP-SAT left open, 144 of them at $\tau=0.40$; the windows at $\tau=0.5$ and $W=60$ belong to the main record, so every grid value is exact, in those 223 graphs on VCSolver's proof alone. Search grows as the cutoff falls: VCSolver needs a median of 0.94 seconds and under 80 seconds at $\tau=0.40$, and at most 4.8 seconds in every other setting, and we make no claim below $\tau=0.40$. %src: results/round3_summary.json vcs_grid
+How the number of windows with $\alpha(G)<30$ moves with the cutoff and window length is in the online appendix.
+
+
+\paragraph{Limits} The instances come from one index, one country and one estimator of correlation; with 60 days, every sample correlation matrix has rank at most 59. Consecutive windows share 55 of their 60 days, so the summary statistics describe this sequence of graphs and are not independent samples. Solver times come from one machine and would move with hardware and versions; for that reason Section~\ref{sec:easy} measures search effort by the number of branches. A brief exact check of resampling the 60 days is in the online appendix. %src: results/derived_round2.json sgm_ratios

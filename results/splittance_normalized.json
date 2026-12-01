@@ -1,0 +1,13 @@
+{
+  "windows": 2054,
+  "over_pairs": {
+    "min": 0.0013,
+    "median": 0.0257,
+    "max": 0.0776
+  },
+  "over_edges": {
+    "min": 0.0027,
+    "median": 0.381,
+    "max": 0.841
+  }
+}

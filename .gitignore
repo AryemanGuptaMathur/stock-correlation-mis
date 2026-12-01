@@ -1,0 +1,13 @@
+# Licensed CRSP data must never be committed
+data/crsp_logret.parquet
+data/*.parquet
+data/*.csv
+*.csv.zip
+*.csv.gz
+__pycache__/
+.DS_Store
+.venv/
+external/
+
+# Clique covers of the LP certificates reveal graph edges; regenerate locally (CRSP licence question pending)
+results/lp_witnesses.jsonl.gz

@@ -1,0 +1,15 @@
+{
+  "level1": {
+    "optimal": 25,
+    "windows": 30,
+    "median_seconds": 4.555,
+    "max_gap": 21
+  },
+  "level2": {
+    "optimal": 30,
+    "windows": 30,
+    "median_seconds": 0.10500000000000001,
+    "max_gap": 0
+  },
+  "limit_s": 120.0
+}

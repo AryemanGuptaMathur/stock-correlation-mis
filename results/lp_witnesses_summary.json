@@ -1,0 +1,10 @@
+{
+  "windows": 542,
+  "certified_value_equals_alpha": 542,
+  "denominator": 1000000,
+  "cliques_total": 170612,
+  "cliques_per_window_median": 319.0,
+  "largest_clique": 407,
+  "file_bytes": 547495,
+  "runtime_s": 3.9
+}

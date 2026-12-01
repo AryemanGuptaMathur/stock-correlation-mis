@@ -1,0 +1,13 @@
+{
+  "n_windows": 14,
+  "n_exact": 14,
+  "n_timeout": 0,
+  "alarm_s": 600,
+  "all_rebuilds_match": true,
+  "all_sets_independent": true,
+  "bracket_violations": 0,
+  "n_alpha_ge_30": 2,
+  "n_alpha_below_30": 12,
+  "max_seconds": 0.31,
+  "runtime_s": 2.3
+}

@@ -1,0 +1,8 @@
+{
+  "windows": 2054,
+  "same_vertices": 2054,
+  "same_edges": 2054,
+  "windows_with_near_threshold_pairs": 1,
+  "straddling_pairs_total": 0,
+  "differing": []
+}

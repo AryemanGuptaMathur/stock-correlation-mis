@@ -1,0 +1,31 @@
+{
+  "n_windows": 2054,
+  "greedy_check_failures": 0,
+  "nonpos": {
+    "median": 3.0,
+    "max": 130,
+    "windows_over_1pct": 886,
+    "windows_with_negative_part_edges": 0
+  },
+  "jaccard": {
+    "min": 0.0,
+    "median": 0.28635,
+    "max": 0.9771
+  },
+  "fit_in_bracket": 0,
+  "fit_above_ceiling": 2054,
+  "fit_below_constructed": 0,
+  "rel_dev_from_bracket_midpoint": {
+    "median": 1.516,
+    "q10": 0.464,
+    "q90": 2.68
+  },
+  "exact_windows": {
+    "n": 57,
+    "diff_min": 16,
+    "diff_median": 57.0,
+    "diff_max": 156,
+    "abs_diff_median": 57.0
+  },
+  "runtime_s": 30.6
+}
