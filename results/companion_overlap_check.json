@@ -1,0 +1,17 @@
+{
+ "source": "paper/paper_cor/supplement.tex (C&OR branch cor, commit f7d0cf5), read-only",
+ "checked": "2026-12-01",
+ "companion_exact_above_30": {
+  "2009-01-26": 31,
+  "2010-07-29": 32
+ },
+ "note_exact": {
+  "2009-01-26": 31,
+  "2010-07-29": 32
+ },
+ "agree": true,
+ "companion_exact_total": 55,
+ "companion_bracket_figure": "supplement fig:frontier, greedy (lower) and clique-partition (upper) bounds on alpha at tau=0.5, all 2,054 windows",
+ "companion_prop_onefactor": "supplement prop:onefactor, proof in sec:proofS, cites the note",
+ "companion_rewiring": "supplement sec:nulls: 20 switch chains per window on 171 non-overlapping windows, lower certificates only; separate draw from the note's rewire10 (206 windows, 10 chains)"
+}
